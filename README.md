@@ -89,8 +89,7 @@ fprintf('Accuracy R = %.4f | Recovery time = %.4f s\n', R, recovery_time);
 | Parameter | Paper Setting | MATLAB Expression |
 | :--- | :--- | :--- |
 | Signal dimension `n` | `{2000, 4000, 8000}` | `nn = [2000 4000 8000]` |
-| Sparsity ratio `s / n` | `{1%, 2%, 4%, 8%}` | `ss = [0.01 0.02 0.04 0.08]` |
-| Sparsity `s` | `⌈(s/n) * n⌉` | `s = ceil(ss(j) * n)` |
+| Sparsity `s` | `1%, 2%, 4%, 8%` of `n` | `ss = [0.01 0.02 0.04 0.08]; s = ceil(ss(j) * n)` |
 | Measurements per matrix `k` | `⌈2s ln n⌉` | `k = ceil(2 * s * log(n))` |
 | Matrices per half `r₀` (`tr`) | `⌈ln n⌉` (`2 * r₀` total) | `tr = ceil(log(n))` *(if your driver sets `trails = 2*ceil(log(n))`, pass `trails / 2`)* |
 | Non-zero signal value | `1` (`z ∈ {0, 1}ⁿ`) | `z_value = 1` |
