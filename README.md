@@ -1,6 +1,6 @@
 # Sparse Signal Recovery from Random Measurements (`RAND`)
 
-Official MATLAB implementation of **Algorithm 3 (Support Set Determination / `RAND`)** from our **IEEE ISIT 2026** paper:
+MATLAB implementation of **Algorithm 3 (Support Set Determination / `RAND`)**, based on our **IEEE ISIT 2026** paper:
 
 > **Sparse Signal Recovery from Random Measurements**  
 > Man Ting Wong and Siu-Wing Cheng  
@@ -157,6 +157,10 @@ function [n_guess, n_correct, s, sigma, sol, z, ...
 | `intersection_set` | Overlap between predicted support `list` and ground-truth support `s_idx`. |
 
 ---
+
+## Disclaimer
+
+This code is uploaded on a **best-effort** basis from a larger, multi-stage research project. While `alt_t.m` implements the core vectorized support-set recovery algorithm (Algorithm 3 / `RAND`) presented in the IEEE ISIT 2026 paper, other versions and benchmarking harnesses existed over the course of the project, so minor discrepancies, legacy variable names, commented-out code, or unoptimized details may be present.
 
 ## Citation
 
